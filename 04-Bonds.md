@@ -12,13 +12,13 @@ Here $D(t)$ is the price today of £1 paid at time $t$, which is exactly a **zer
 
 $$P = \sum_{k=1}^{n}\frac{CF_k}{(1+y/m)^{k}} = c\,\frac{1-(1+y/m)^{-n}}{y/m} + \frac{F}{(1+y/m)^{n}},$$
 
-where $c$ is the coupon per period. That $y$ is the **yield to maturity**: given the price, it is the bond's IRR. Two consequences show up everywhere. Price and yield move in opposite directions. And a bond trades at par when coupon = yield, above par (premium) when coupon > yield, and below par (discount) when coupon < yield.
+where $c$ is the coupon per period. That $y$ is the **yield to maturity**: given the price, it is the bond's IRR. Price and yield move in opposite directions and a bond trades at par when coupon = yield, above par (premium) when coupon > yield, and below par (discount) when coupon < yield.
 
 In reality the rate depends on the horizon. **Spot rates** $s_t$ price a single payment at $t$, so $D(t) = (1+s_t)^{-t}$. **Forward rates** $f_{t_1,t_2}$ are the rates you can lock in today for borrowing between two future dates. No-arbitrage ties them together:
 
 $$(1+s_{t_2})^{t_2}=(1+s_{t_1})^{t_1}(1+f_{t_1,t_2})^{t_2-t_1}$$
 
-**The idea to remember:** a bond's fair price is its cash flows discounted by the market's discount factors, anything else is free money for somebody.
+**The idea to remember from the lectures:** a bond's fair price is its cash flows discounted by the market's discount factors, anything else is free money for somebody.
 
 ## My example
 
@@ -42,6 +42,14 @@ Then $(1+s_4)^4 = (1+s_3)^3(1+f_{3,4}) = 1.141 \times 1.051$, so $s_4 = 4.65\%$.
 
 $$\frac{100}{1.141} + \frac{100}{1.141 \times 1.051} = 87.64 + 83.39 = \text{£}171.$$
 
+**Exercise 6 (zeros to rates).** One unit of the 1-year zero costs $D(1) = 0.931$, so $s_1 = \frac{1}{0.931}-1 = 7.4\%$. Similarly $D(3) = 0.785$, so $s_3 = 0.785^{-1/3}-1 = 8.4\%$. The two-year forward from year 1 to 3 satisfies
+
+$$(1+f_{1,3})^2 = \frac{D(1)}{D(3)} = \frac{0.931}{0.785} = 1.186 \quad\Rightarrow\quad f_{1,3} = 8.9\%.$$
+
+This is higher than both spot rates, which is what an upward-sloping curve looks like.
+
 **Exercise 7 (price from zero-coupon prices).** Unit zero-coupon prices are the discount factors $D(t)$. The bond pays four coupons of $\frac{0.04 \times 500000}{2} = \text{£}10{,}000$ and nothing else, so
 
 $$P = 10000\,(0.95 + 0.92 + 0.86 + 0.84) = \text{£}35{,}700.$$
+
+
