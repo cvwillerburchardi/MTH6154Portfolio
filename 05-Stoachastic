@@ -1,0 +1,53 @@
+# Week 5: Stochastic interest rates
+
+## Summary
+
+So far we have pretended to know future interest rates, but in reality we don't quite. This week the rate for each future year is a **random variable** $R$, and the money we end up with becomes random too. We can't say what we will have, only describe its distribution: its mean, its spread, the probability of falling short.
+
+The first surprise is that you can't just plug the average rate in. With continuous compounding a deposit grows by $e^{R}$, and
+
+$$E\left[e^{R}\right] \neq e^{E[R]}.$$
+
+Because $e^{x}$ is convex, randomness pushes the expected growth up (Jensen's inequality: $E[e^{R}] \ge e^{E[R]}$). The gap is small but real.
+
+The standard model takes each year's rate as i.i.d. normal, $R_i \sim N(\mu, \sigma^2)$. This is not realistic (rates are correlated and far-off rates are more uncertain), but it is tractable. After $n$ years the total growth is $e^{R_1+\dots+R_n}$. A sum of independent normals is normal, $R_1+\dots+R_n \sim N(n\mu, n\sigma^2)$, so the growth factor is **lognormal**. If $X = e^{Y}$ with $Y \sim N(m, v)$, then
+
+$$E[X]=e^{m+v/2},\qquad \operatorname{Var}(X)=e^{2m+v}\left(e^{v}-1\right).$$
+
+Lognormal variables are always positive and skewed to the right, which is exactly the shape you want for prices and account balances. The **median** is $e^{m}$ (half the outcomes are below it), and the **mean** is a bit higher because a few lucky paths pull it up. Probabilities come from turning the question into one about the normal $Y$ and using $\Phi$.
+
+**The idea to remember:** with random rates, the answer is a distribution. Its median is $e^{n\mu}$, but its mean is larger.
+
+## My example
+
+*I invest £1,000 for 10 years. Each year's continuously compounded rate is $N(5\%, 2\%^2)$, independent across years. What do I expect, and how likely am I to beat a guaranteed 4.5%?*
+
+1. Total log-growth: $W = R_1 + \dots + R_{10} \sim N(10 \times 0.05,\ 10 \times 0.02^2) = N(0.5,\ 0.004)$, so $\text{sd}(W) = \sqrt{0.004} = 0.0632$.
+2. Expected value: $E[A] = 1000\,e^{0.5 + 0.004/2} = \text{£}1{,}652.02$.
+3. Median: $1000\,e^{0.5} = \text{£}1{,}648.72$, slightly below the mean (Jensen again).
+4. Spread: $\text{sd}(A) = 1652.02\sqrt{e^{0.004}-1} = \text{£}104.56$.
+5. A guaranteed 4.5% gives $1000\,e^{0.45} = \text{£}1{,}568.31$. Then
+
+   $$P(A > 1568.31) = P(W > 0.45) = P\left(Z > \frac{0.45-0.5}{0.0632}\right) = P(Z > -0.79) = 78.5\%.$$
+
+   So about one time in five, the safe deposit wins. My spreadsheet simulation of 1,000 runs lands within a couple of percent of every one of these numbers.
+
+## Solved exercises
+
+**Exercise 2 (is $E[e^R] = e^{E[R]}$?).** $R$ is 3% with probability 0.3 and 3.5% with probability 0.7. Then $E[R] = 0.3(0.03) + 0.7(0.035) = 0.0335$, so $e^{E[R]} = 1.034067$. But
+
+$$E[e^{R}] = 0.3\,e^{0.03} + 0.7\,e^{0.035} = 0.3(1.030455) + 0.7(1.035620) = 1.034070.$$
+
+They are not equal, and the expected growth is the bigger one, exactly as convexity predicts.
+
+**Exercise 6 (£100 for 10 years, $R_i \sim N(0.057, 0.0008)$).** The accumulated value is $A_{10} = 100\,e^{W}$ with $W = \sum R_i$. Independence lets us add the variances, so $W \sim N(0.57, 0.008)$ and
+
+$$E[A_{10}] = 100\,e^{0.57 + 0.008/2} = 100\,e^{0.574} = \text{£}177.54.$$
+
+For the chance of beating 110% of that mean, we need $W > 0.574 + \ln 1.1 = 0.6693$:
+
+$$P = 1 - \Phi\left(\frac{0.6693-0.57}{\sqrt{0.008}}\right) = 1 - \Phi(1.11) \approx 13.3\%.$$
+
+Assuming i.i.d. rates is convenient, not realistic: real rates are persistent from year to year.
+
+**Exercise 4 (two models, one answer).** With $1 + R \sim \text{LogNormal}(0.03, 0.01^2)$, £1,000 grows to an expected $1000\,e^{0.03 + 0.01^2/2} = \text{£}1{,}030.51$. Modelling instead the continuously compounded rate as $R \sim N(0.03, 0.01^2)$ gives a growth factor $e^{R}$ that is *the same* lognormal, so the answer is identical. Both are the same model, described in two ways.
