@@ -30,3 +30,18 @@ $$(1+s_{t_2})^{t_2}=(1+s_{t_1})^{t_1}(1+f_{t_1,t_2})^{t_2-t_1}$$
    $$P = 2.25\,\frac{1-1.025^{-16}}{0.025} + \frac{100}{1.025^{16}} = 29.37 + 67.36 = \text{£}96.74$$
 
 3. It is below par because the coupon (4.5%) is below the yield (5%).
+
+
+## Solved exercises
+
+**Exercise 5 (spot and forward rates).** LIBOR rates are simple rates, so $1 + t\,r_t = (1+s_t)^t$. That gives $s_1 = 3.5\%$, $s_2 = 1.08^{1/2}-1 = 3.92\%$ and $s_3 = 1.141^{1/3}-1 = 4.50\%$. For $f_{3,4}$, borrowing from 3 to 4 and then from 4 to 5 must match borrowing from 3 to 5:
+
+$$(1+f_{3,4})(1+f_{4,5}) = (1+f_{3,5})^2 \quad\Rightarrow\quad f_{3,4} = \frac{1.05^2}{1.049}-1 = 5.10\%$$
+
+Then $(1+s_4)^4 = (1+s_3)^3(1+f_{3,4}) = 1.141 \times 1.051$, so $s_4 = 4.65\%$. Two payments of £100 at years 3 and 4 are worth
+
+$$\frac{100}{1.141} + \frac{100}{1.141 \times 1.051} = 87.64 + 83.39 = \text{£}171.$$
+
+**Exercise 7 (price from zero-coupon prices).** Unit zero-coupon prices are the discount factors $D(t)$. The bond pays four coupons of $\frac{0.04 \times 500000}{2} = \text{£}10{,}000$ and nothing else, so
+
+$$P = 10000\,(0.95 + 0.92 + 0.86 + 0.84) = \text{£}35{,}700.$$
