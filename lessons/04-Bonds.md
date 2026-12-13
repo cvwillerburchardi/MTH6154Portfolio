@@ -1,5 +1,7 @@
  Week 4: Bonds
 
+[Back to contents](../README.md)
+
 ## Summary
 
 A **bond** is a loan you can trade. The issuer pays a **coupon** (coupon rate × face value, often split into two payments a year) and repays the **face value** $F$ at maturity. A gilt is a UK government bond. So a bond is just a list of known cash flows, and Weeks 1 and 2 already tell us how to value it.
