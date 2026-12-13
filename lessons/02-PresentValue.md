@@ -1,5 +1,7 @@
 # Week 2: Present value
 
+[Back to contents](../README.md)
+
 ## Summary
 
 The **present value** of £$C$ paid at time $t$ is $C \cdot D(t)$, where $D(t)$ is the **discount factor**. With a yearly compounded rate,
