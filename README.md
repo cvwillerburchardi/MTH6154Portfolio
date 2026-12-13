@@ -9,12 +9,13 @@ module MTH6154 Financial Mathematics I.
 |---|---|---|---|
 | 1 | Interest rates | [notes](lessons/01-InterestRates.md) | [xlsx](spreadsheets/01-InterestRates.xlsx) |
 | 2 | Present value | [notes](lessons/02-PresentValue.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
-| 3 | Immunisation | [notes](lessons/03-Immunisation.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
-| 4 | Bonds | [notes](lessons/04-Bonds.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
-| 5 | Stochastic interest rates | [notes](lessons/05-Stoachastic.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
-| 6 | Equities and derivatives | [notes](lessons/06-Equities.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
+| 3 | Immunisation | [notes](lessons/03-Immunisation.md) | [xlsx](spreadsheets/03-Immunisation.xlsx) |
+| 4 | Bonds | [notes](lessons/04-Bonds.md) | [xlsx](spreadsheets/04-Bonds.xlsx) |
+| 5 | Stochastic interest rates | [notes](lessons/05-Stoachastic.md) | [xlsx](spreadsheets/05-Stoachastic.xlsx) |
+| 6 | Equities and derivatives | [notes](lessons/06-Equities.md) | [xlsx](spreadsheets/06Equities.xlsx) |
 
 ## AI use
 
-Write here what, if anything, you used AI tools for (e.g. "asked Copilot why
-my `NORM.S.DIST` formula gave an error"). Write "None" otherwise.
+Used AI tools for excel questions on formatting.
+Asked Claude ('Why are my axis titles in excel glitching?')
+Asked Claude ('Why are my formulas showing up as text and not computing?')
