@@ -1,4 +1,4 @@
-# Financial Mathematics I: my study portfolio
+# Financial Mathematics I: Caroline Willer-Burchardi's Study Portfolio
 
 *Caroline Willer-Burchardi*, Queen Mary University of London, 2026–27.
 
@@ -9,14 +9,10 @@ module MTH6154 Financial Mathematics I.
 |---|---|---|---|
 | 1 | Interest rates | [notes](lessons/01-InterestRates.md) | [xlsx](spreadsheets/01-InterestRates.xlsx) |
 | 2 | Present value | [notes](lessons/02-PresentValue.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
-| 3 | Immunisation | | |
-| 4 | Bonds | | |
-| 5 | Stochastic interest rates | | |
-| 6 | Equities and derivatives | | |
-| 8 | The arbitrage theorem | | |
-| 9 | One-period binomial model | | |
-| 10 | Multi-period binomial model | | |
-| 11 | Black–Scholes | | |
+| 3 | Immunisation | [notes](lessons/03-Immunisation.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
+| 4 | Bonds | [notes](lessons/04-Bonds.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
+| 5 | Stochastic interest rates | [notes](lessons/05-Stoachastic.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
+| 6 | Equities and derivatives | [notes](lessons/06-Equities.md) | [xlsx](spreadsheets/02-PresentValue.xlsx) |
 
 ## AI use
 
