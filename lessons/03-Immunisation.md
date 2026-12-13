@@ -1,5 +1,7 @@
 # Week 3: Immunisation
 
+[Back to contents](../README.md)
+
 ## Summary
 
 A pension fund has promised fixed payments in the future (its **liabilities**) and holds investments to pay for them (its **assets**). If interest rates move, both present values change. The danger is that they change by different amounts. **Immunisation** means arranging the assets so that a small rate move cannot leave you short.
