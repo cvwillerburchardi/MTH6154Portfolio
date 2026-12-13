@@ -1,5 +1,7 @@
 # Week 6: Equities and derivatives
 
+[Back to contents](../README.md)
+
 ## Summary
 
 A **share** is a slice of a company: its price $S(t)$ is random. A **derivative** is a contract whose value depends on some underlying asset, usually a share price. This week inclass we covered three of them:
