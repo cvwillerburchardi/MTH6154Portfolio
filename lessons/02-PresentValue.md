@@ -14,9 +14,9 @@ The **net present value** of a project is the sum of all its discounted cash flo
 
 $$\text{NPV}(r)=\sum_{i}\frac{C_{i}}{(1+r)^{t_{i}}}$$
 
-If $\text{NPV} > 0$, the investment beats leaving the money in the bank at rate $r$. The **internal rate of return** (IRR) is the rate that makes NPV exactly zero: essentially the project's own built-in interest rate. For the usual shape, one payment out followed by money coming in (or the reverse), $\text{NPV}(r)$ is monotonic. It runs from $-\infty$ as $r \to -1$ up to $C_0$ as $r \to \infty$, so it crosses zero exactly once and the IRR is well defined. With signs that flip more than once, you can get two IRRs or none, and then the IRR stops meaning anything.
+If $\text{NPV} > 0$, the investment is better than leaving the money in the bank at rate $r$, so it is a good investment to make. The **internal rate of return** (IRR) is the rate that makes NPV exactly zero: essentially the project's own built-in interest rate. For the usual shape, one payment out followed by money coming in (or the reverse), $\text{NPV}(r)$ is monotonic. It runs from $-\infty$ as $r \to -1$ up to $C_0$ as $r \to \infty$, so it crosses zero exactly once and the IRR is well defined. With signs that flip more than once, you can get two IRRs or none, and then the IRR stops meaning anything.
 
-Equal payments give geometric series, which is useful to their clean formulas:
+Equal payments give geometric series, which is useful for their clean formulas:
 
 - **Annuity / loan:** a loan $L$ repaid by $n$ equal instalments $P$ at rate $i$ per period satisfies
 
@@ -59,5 +59,9 @@ If rates go up, $P$ goes up too: a bigger $i$ makes the fraction smaller, so you
 (c) The first payment is in 10 years: at year 9 this looks exactly like case (a), so
 
 $$\text{PV} = \frac{62500}{1.04^{9}} = \text{£}43{,}911.67$$
+
+## Spreadsheet
+
+[02-PresentValue.xlsx](../excel/02-PresentValue.xlsx) has three sheets: *Instructions*, *Project* and *Loan*. *Project* it discounts each cash flow, adds them up, works out the IRR and tells you if it's a good investment. *Loan* works out the equal installment on a loan using the geometric sum I showed above.
 
 
