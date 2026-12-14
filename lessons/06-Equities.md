@@ -58,4 +58,4 @@ The euro interest rate plays the same role a dividend would for a share.
 
 # Spreadsheet
 
-[06-Derivatives.xlsx](../excel/06-Equities.xlsx) has three sheets: *Instructions*, *Payoffs* and *Put-Call Parity*. *Payoffs* draws the payoff and profit at expiry for seven positions you pick from a drop-down: long or short call, long or short put and long or short forward. It also works out the fair forward price $S(0)/D(T)$. *Put-Call Parity* checks if a call and a put with the same strike and expiry satisfy this, and works out the interest rate that would make it hold.
+[06-Derivatives.xlsx](../excel/06-EquitiesD.xlsx) has three sheets: *Instructions*, *Payoffs* and *Put-Call Parity*. *Payoffs* draws the payoff and profit at expiry for seven positions you pick from a drop-down: long or short call, long or short put and long or short forward. It also works out the fair forward price $S(0)/D(T)$. *Put-Call Parity* checks if a call and a put with the same strike and expiry satisfy this, and works out the interest rate that would make it hold.
