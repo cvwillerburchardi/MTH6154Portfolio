@@ -33,8 +33,6 @@ $$V_A = V_L,\qquad \tau_A=\tau_L,\qquad c_A \ge c_L$$
    Taking 5 times the first equation away from the second leaves $15Qe^{-1.00} = 27.01$, so $Qe^{-1.00} = \text{£}1.801\text{m}$ and $Pe^{-0.25} = \text{£}3.580\text{m}$. These are the amounts to invest today.
 4. Face values to buy: $P = 3.580e^{0.25} = \text{£}4.597\text{m}$ due in year 5 and $Q = 1.801e^{1.00} = \text{£}4.895\text{m}$ due in year 20.
 5. Asset convexity: $c_A = \frac{25(3.580) + 400(1.801)}{5.381} = 150.5 > 111.1$, so the fund is Redington immune. To double-check, I repriced everything at new rates. At 8% the assets are worth £4.070m and the liabilities £4.003m, a surplus of £0.067m. At 2% the surplus is £0.138m. So either way the fund ends up slightly ahead.
-4. Face values to buy: $3.580e^{0.25} = \text{£}4.597\text{m}$ due in year 5 and $1.801e^{1.00} = \text{£}4.895\text{m}$ due in year 20.
-5. Asset convexity: $c_A = \frac{3.580(25) + 1.801(400)}{5.381} = 150.5 > 111.1$, so Redington holds. Check: if rates jump to 8%, assets are worth £4.070m and liabilities £4.003m, a surplus of £0.067m. If rates fall to 2%, the surplus is £0.138m. The fund comes out ahead either way.
 
 ## Solved exercises
 
