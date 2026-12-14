@@ -15,7 +15,6 @@ module MTH6154 Financial Mathematics I.
 | 6 | Equities and derivatives | [notes](lessons/06-Equities.md) | [xlsx](spreadsheets/06EquitiesD.xlsx) |
 
 ## AI use
-
 Used AI tools for excel questions on Excel and Markup formatting.
 Asked Claude ('Why are my axis titles in excel glitching?')
 Asked Claude ('Why are my formulas showing up as text and not computing?')
