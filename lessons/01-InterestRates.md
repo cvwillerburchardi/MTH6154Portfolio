@@ -6,7 +6,7 @@
 
 The module started by addressing the time value of money. Think about if someone was offered $1,000 today or $1,000 ten years down the line. Most rational people would take the $1,000 imemdiately because the money can be invested by putting it in a bank and then earning interest, which I will get to. Additionally, inflation causes prices to raise over time, so the $1,000 in ten years becomes worth less than in the present as you can buy less with it. In order to compare the $1,000 at different dates we use interest rates. 
 
-Simple and Compunded Interest:
+Simple and Compounded Interest:
 
 When an amount P, the principal, is borrowed at a nominal annual rate r, the borrower owes P(1 + r) after one year. Interest is usually compunded, charged several times a year, with each charge applying ot the built up interset and prinicpal. COmpunded n times a year, each period charges r/n, so after one year the ammount owed is P(1 + r/n)^n.  
 
