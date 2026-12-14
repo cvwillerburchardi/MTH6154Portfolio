@@ -62,6 +62,6 @@ $$\text{PV} = \frac{62500}{1.04^{9}} = \text{£}43{,}911.67$$
 
 ## Spreadsheet
 
-[02-PresentValue.xlsx](../excel/02-PresentValue.xlsx) has three sheets: *Instructions*, *Project* and *Loan*. *Project* it discounts each cash flow, adds them up, works out the IRR and tells you if it's a good investment. *Loan* works out the equal installment on a loan using the geometric sum I showed above.
+[02-PresentValue.xlsx](../spreadsheets/02-PresentValue.xlsx) has three sheets: *Instructions*, *Project* and *Loan*. *Project* it discounts each cash flow, adds them up, works out the IRR and tells you if it's a good investment. *Loan* works out the equal installment on a loan using the geometric sum I showed above.
 
 
