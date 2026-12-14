@@ -57,4 +57,4 @@ They're not equal, and the expected growth factor is the bigger one, just like t
 
 ## Spreadsheet
 
-[05-StochasticRates.xlsx](../excel/05-StochasticRates.xlsx) has two sheets: *Instructions* and *Model*. It uses the formulas from the lesson directly: after $n$ years the deposit is $P \cdot S_n$ with $S_n \sim \text{LogNormal}(n\mu, n\sigma^2)$. A chart shows the median and the two quartiles year by year, so you can see the range of outcomes spreading out over time. 
+[05-StochasticRates.xlsx](../spreadsheets/05-StochasticRates.xlsx) has two sheets: *Instructions* and *Model*. It uses the formulas from the lesson directly: after $n$ years the deposit is $P \cdot S_n$ with $S_n \sim \text{LogNormal}(n\mu, n\sigma^2)$. A chart shows the median and the two quartiles year by year, so you can see the range of outcomes spreading out over time. 
