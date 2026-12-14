@@ -8,27 +8,53 @@ The module started by addressing the time value of money. Think about if someone
 
 Simple and Compunded Interest:
 
-When an amount P, the principal, is borrowed at a nominal annual rate r, the borrower owes P(1 + r) after one year. Interest is usually compunded, charged several times a year, with each charge applying ot the built up interset and prinicpal. COmpunded n times a year, each period charges r/n, so after one year the ammount owed is P(1 + r/n)^n. For example, $100 borrowed at (give good example).  
+When an amount P, the principal, is borrowed at a nominal annual rate r, the borrower owes P(1 + r) after one year. Interest is usually compunded, charged several times a year, with each charge applying ot the built up interset and prinicpal. COmpunded n times a year, each period charges r/n, so after one year the ammount owed is P(1 + r/n)^n.  
 
 Effective rate:
 
-As compunding frequency changes the cost of a loan, nominal rates cannot be compared directly. Thus, the effective rate measures the interest paid over one year as a proportion of the principal: r = (1 + r/n)^m - 1. This rate is published by UK lenders.  
+As compounding frequency changes the cost of a loan, nominal rates cannot be compared directly. Thus, the effective rate measures the interest paid over one year as a proportion of the principal: r = (1 + r/n)^m - 1. This rate is published by UK lenders.  
 
-Continuous Compunding:
+Continuous Compounding:
 As compunding becomes more and more frequent, the amount owed after one year approaches a limit. P(1+r/n)^n --> Pe as n goes to infinity. So under continuos compunding, a prinicpal grows to Pe^r^T after T years and the effective rate is e^r - 1. If you set Pe^r^T = 2p, you get the doubling time T.
 
 ## My example
 
-A situation you made up (your own numbers, not the ones in the lecture
-notes), worked step by step.
+I’ve got £2,500 saved from a summer job. A savings account offers 4.5% nominal, compounded monthly, and inflation is 3%. How much will I have after 5 years, what am I really earning, and when do I hit £3,500?
+
+Monthly rate: 0.045/12=0.00375. Number of months: 5×12=60.
+Balance: 2500×1.0037560=£3,129.49. With simple interest it would only be 2500×1+0.045×5=£3,062.50, so compounding gets me about £67 extra.
+Effective rate: 1.0037512−1=4.594%. This is the number to compare with other accounts.
+Real rate: 0.04594−0.031.03=1.55% a year. So my spending power grows way more slowly than the balance does.
+Time to £3,500: solve 2500×1.0037512T=3500 by taking logs of both sides: T=ln1.412ln1.00375=7.49 years, so about 7 and a half years.
 
 ## Solved exercises
 
-### Exercise 1.x (from Exercise Sheet 1)
+**Exercise 5 (£1,000 now, £1,200 in two years)**
 
-Question, then your solution.
+> **Question.** Consider an asset that, for an initial investment of £1,000, gives you a payment of £1,200 in two years' time (the £1,000 is not returned to you).
+>
+> (a) What is (i) the return, (ii) the profit, (iii) the rate of return, (iv) the annualised rate of return, (v) the IRR, (vi) the IRR if the payment is taxed at 5%?
+>
+> (b) Suppose the prevailing interest rate is 7%. Would you consider this a good investment (i) if there is no tax, (ii) if the payment is taxed at 5%?
+
+**Solution.** The return is £1,200 and the profit is £200, so the rate of return is $R = 200/1000 = 20\%$. The annualised rate of return is $R/T = 10\%$ a year. The IRR solves
+
+$$1000 = \frac{1200}{(1+r)^2} \quad\Rightarrow\quad r = \sqrt{1.2}-1 = 9.54\%.$$
+
+It's lower than 10% because just dividing by $T$ ignores compounding. If the payment is taxed at 5%, then $1000 = \frac{1200 \times 0.95}{(1+r)^2}$, which gives $r = \sqrt{1.14}-1 = 6.77\%$. With a 7% market rate, the untaxed deal is worth it (9.54% > 7%) but the taxed one isn't (6.77% < 7%).
+
+**Exercise 6 (which credit card?)**
+
+> **Question.** Credit card company A charges a 23.4% nominal rate compounded daily, company B charges a 23.5% nominal rate compounded monthly, and company C charges a 24.2% nominal rate compounded annually. Which company offers the best deal?
+
+**Solution.** For a borrower, the cheapest card is the one with the lowest *effective* rate:
+
+- A: $\left(1+\frac{0.234}{365}\right)^{365}-1 = 26.4\%$
+- B: $\left(1+\frac{0.235}{12}\right)^{12}-1 = 26.2\%$
+- C: $(1 + 0.242) - 1 = 24.2\%$, since it compounds once a year
+
+So C has the highest headline rate but is actually the cheapest, because its interest only gets added once a year.
 
 ## Spreadsheet
 
-[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): what it
-does, which cells to change and what to look at.
+[01-InterestRates.xlsx](../spreadsheets/01-InterestRates.xlsx): has three sheets: *Instructions*, *Growth* and *Effective Rates*. *Growth* shows £1,000 (or any amount) growing under simple, compound and continuous interest on one chart. The default rate is the Bank of England's Bank Rate (4%, November 2026).
