@@ -21,21 +21,23 @@ As compunding becomes more and more frequent, the amount owed after one year app
 
 I’ve got £2,500 saved from a summer job. A savings account offers 4.5% nominal, compounded monthly, and inflation is 3%. How much will I have after 5 years, what am I really earning, and when do I hit £3,500?
 
-Monthly rate: 0.045/12=0.00375. Number of months: 5×12=60.
-Balance: 2500×1.0037560=£3,129.49. With simple interest it would only be 2500×1+0.045×5=£3,062.50, so compounding gets me about £67 extra.
-Effective rate: 1.0037512−1=4.594%. This is the number to compare with other accounts.
-Real rate: 0.04594−0.031.03=1.55% a year. So my spending power grows way more slowly than the balance does.
-Time to £3,500: solve 2500×1.0037512T=3500 by taking logs of both sides: T=ln1.412ln1.00375=7.49 years, so about 7 and a half years.
+1. **Monthly rate:** $0.045/12 = 0.00375$. **Number of months:** $5 \times 12 = 60$.
+2. **Balance:** $2500 \times 1.00375^{60} = \text{£}3{,}129.49$. With simple interest it would only be $2500 \times (1 + 0.045 \times 5) = \text{£}3{,}062.50$, so compounding gets me about £67 extra.
+3. **Effective rate:** $1.00375^{12} - 1 = 4.594\%$. This is the number to compare with other accounts.
+4. **Real rate:** $\frac{0.04594 - 0.03}{1.03} = 1.55\%$ a year. So my spending power grows way more slowly than the balance does.
+5. **Time to £3,500:** solve $2500 \times 1.00375^{12T} = 3500$ by taking logs of both sides:
+$$T = \frac{\ln 1.4}{12 \ln 1.00375} = 7.49 \text{ years},$$
+so about seven and a half years.
 
 ## Solved exercises
 
 **Exercise 5**
 
-> **Question.** Consider an asset that, for an initial investment of £1,000, gives you a payment of £1,200 in two years' time (the £1,000 is not returned to you).
->
-> (a) What is (i) the return, (ii) the profit, (iii) the rate of return, (iv) the annualised rate of return, (v) the IRR, (vi) the IRR if the payment is taxed at 5%?
->
-> (b) Suppose the prevailing interest rate is 7%. Would you consider this a good investment (i) if there is no tax, (ii) if the payment is taxed at 5%?
+**Question.** Consider an asset that, for an initial investment of £1,000, gives you a payment of £1,200 in two years' time (the £1,000 is not returned to you).
+
+ (a) What is (i) the return, (ii) the profit, (iii) the rate of return, (iv) the annualised rate of return, (v) the IRR, (vi) the IRR if the payment is taxed at 5%?
+
+ (b) Suppose the prevailing interest rate is 7%. Would you consider this a good investment (i) if there is no tax, (ii) if the payment is taxed at 5%?
 
 **Solution.** The return is £1,200 and the profit is £200, so the rate of return is $R = 200/1000 = 20\%$. The annualised rate of return is $R/T = 10\%$ a year. The IRR solves
 
@@ -45,13 +47,13 @@ It's lower than 10% because just dividing by $T$ ignores compounding. If the pay
 
 **Exercise 6**
 
-> **Question.** Credit card company A charges a 23.4% nominal rate compounded daily, company B charges a 23.5% nominal rate compounded monthly, and company C charges a 24.2% nominal rate compounded annually. Which company offers the best deal?
+**Question.** Credit card company A charges a 23.4% nominal rate compounded daily, company B charges a 23.5% nominal rate compounded monthly, and company C charges a 24.2% nominal rate compounded annually. Which company offers the best deal?
 
 **Solution.** For a borrower, the cheapest card is the one with the lowest *effective* rate:
 
-- A: $\left(1+\frac{0.234}{365}\right)^{365}-1 = 26.4\%$
-- B: $\left(1+\frac{0.235}{12}\right)^{12}-1 = 26.2\%$
-- C: $(1 + 0.242) - 1 = 24.2\%$, since it compounds once a year
+A: $\left(1+\frac{0.234}{365}\right)^{365}-1 = 26.4\%$
+B: $\left(1+\frac{0.235}{12}\right)^{12}-1 = 26.2\%$
+C: $(1 + 0.242) - 1 = 24.2\%$, since it compounds once a year
 
 So C has the highest headline rate but is actually the cheapest, because its interest only gets added once a year.
 
