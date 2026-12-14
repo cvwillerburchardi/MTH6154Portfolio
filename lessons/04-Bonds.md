@@ -66,4 +66,4 @@ It's higher than both spot rates, which is what you'd expect when spot rates go 
 
 ## Spreadsheet
 
-[04-Bonds.xlsx](../excel/04-Bonds.xlsx) has two sheets: *Instructions* and *Pricer*, for a bond with yearly coupons. It lists every coupon and the redemption payment, discounts each one and adds them up. A chart shows the price for interest rates from 0% to 10%. The starting numbers are my example.
+[04-Bonds.xlsx](../spreadsheets/04-Bonds.xlsx) has two sheets: *Instructions* and *Pricer*, for a bond with yearly coupons. It lists every coupon and the redemption payment, discounts each one and adds them up. A chart shows the price for interest rates from 0% to 10%. The starting numbers are my example.
