@@ -8,14 +8,14 @@ The module started by addressing the time value of money. Think about if someone
 
 Simple and Compounded Interest:
 
-When an amount P, the principal, is borrowed at a nominal annual rate r, the borrower owes P(1 + r) after one year. Interest is usually compunded, charged several times a year, with each charge applying ot the built up interset and prinicpal. COmpunded n times a year, each period charges r/n, so after one year the ammount owed is P(1 + r/n)^n.  
+When an amount P, the principal, is borrowed at a nominal annual rate r, the borrower owes P(1 + r) after one year. Interest is usually compunded, charged several times a year, with each charge applying ot the built up interset and prinicpal. COmpunded n times a year, each period charges r/n, so after one year the ammount owed is $P\left(1 + \frac{r}{n}\right)^n$.
 
 Effective rate:
 
-As compounding frequency changes the cost of a loan, nominal rates cannot be compared directly. Thus, the effective rate measures the interest paid over one year as a proportion of the principal: r = (1 + r/n)^m - 1. This rate is published by UK lenders.  
+As compounding frequency changes the cost of a loan, nominal rates cannot be compared directly. Thus, the effective rate measures the interest paid over one year as a proportion of the principal: $r_{\text{eff}} = \left(1 + \frac{r}{n}\right)^n - 1$ This rate is published by UK lenders.  
 
 Continuous Compounding:
-As compunding becomes more and more frequent, the amount owed after one year approaches a limit. P(1+r/n)^n --> Pe as n goes to infinity. So under continuos compunding, a prinicpal grows to Pe^r^T after T years and the effective rate is e^r - 1. If you set Pe^r^T = 2p, you get the doubling time T.
+As compunding becomes more and more frequent, the amount owed after one year approaches a limit. As $n \to \infty$, $P\left(1 + \frac{r}{n}\right)^n \to Pe^{r}$. So under continuous compounding, a principal $P$ grows to $Pe^{rT}$ after $T$ years, and the effective rate is $e^{r} - 1$. Setting $Pe^{rT} = 2P$ gives the doubling time $T = \frac{\ln 2}{r}$.
 
 ## My example
 
@@ -29,7 +29,7 @@ Time to £3,500: solve 2500×1.0037512T=3500 by taking logs of both sides: T=ln1
 
 ## Solved exercises
 
-**Exercise 5 (£1,000 now, £1,200 in two years)**
+**Exercise 5**
 
 > **Question.** Consider an asset that, for an initial investment of £1,000, gives you a payment of £1,200 in two years' time (the £1,000 is not returned to you).
 >
@@ -43,7 +43,7 @@ $$1000 = \frac{1200}{(1+r)^2} \quad\Rightarrow\quad r = \sqrt{1.2}-1 = 9.54\%.$$
 
 It's lower than 10% because just dividing by $T$ ignores compounding. If the payment is taxed at 5%, then $1000 = \frac{1200 \times 0.95}{(1+r)^2}$, which gives $r = \sqrt{1.14}-1 = 6.77\%$. With a 7% market rate, the untaxed deal is worth it (9.54% > 7%) but the taxed one isn't (6.77% < 7%).
 
-**Exercise 6 (which credit card?)**
+**Exercise 6**
 
 > **Question.** Credit card company A charges a 23.4% nominal rate compounded daily, company B charges a 23.5% nominal rate compounded monthly, and company C charges a 24.2% nominal rate compounded annually. Which company offers the best deal?
 
