@@ -8,7 +8,7 @@ The module started by addressing the time value of money. Think about if someone
 
 Simple and Compounded Interest:
 
-When an amount P, the principal, is borrowed at a nominal annual rate r, the borrower owes P(1 + r) after one year. Interest is usually compunded, charged several times a year, with each charge applying ot the built up interset and prinicpal. COmpunded n times a year, each period charges r/n, so after one year the ammount owed is $P\left(1 + \frac{r}{n}\right)^n$.
+When an amount P, the principal, is borrowed at a nominal annual rate r, the borrower owes P(1 + r) after one year. Interest is usually compunded, charged several times a year, with each charge applying ot the built up interset and prinicpal. Compunded n times a year, each period charges r/n, so after one year the ammount owed is $P\left(1 + \frac{r}{n}\right)^n$.
 
 Effective rate:
 
