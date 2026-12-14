@@ -30,8 +30,7 @@ Equal payments give geometric series, which is useful to their clean formulas:
 
 1. Discount factors at 8%: $1/1.08^{t} = 0.9259,\ 0.8573,\ 0.7938,\ 0.7350,\ 0.6806,\ 0.6302$ for $t = 1,\dots,6$.
 2. Present values: £5,555.56, £6,430.04, £6,350.66, £5,880.24, £4,764.08, £5,671.53. Together that's £34,652.10.
-3. NPV:
-   $$\text{NPV}(8\%) = -25000 + \sum_{t=1}^{6}\frac{C_t}{1.08^{t}} = -25000 + 34652.10 = \text{£}9{,}652.10$$
+3. NPV: $$\text{NPV}(8\%) = -25000 + \sum_{t=1}^{6}\frac{C_t}{1.08^{t}} = -25000 + 34652.10 = \text{£}9{,}652.10$$
 
    It's positive, so the cart is worth buying.
 
@@ -47,7 +46,7 @@ $$12000 = P(\beta + \beta^2 + \dots + \beta^{36}) = P\,\frac{1-1.005^{-36}}{0.00
 
 If rates go up, $P$ goes up too: a bigger $i$ makes the fraction smaller, so you need a bigger $P$ to cover the £12,000.
 
-**Exercise 4 (perpetuity of £2,500 at 4%)**
+**Exercise 4**
 
 **Question.** A perpetuity pays £2,500 every year. The effective annual interest rate is 4%. Calculate its present value if (a) the first payment is in one year's time, (b) the first payment is today, (c) the first payment is in 10 years' time.
 
