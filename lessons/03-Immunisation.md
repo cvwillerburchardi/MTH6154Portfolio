@@ -4,7 +4,7 @@
 
 ## Summary
 
-A pension fund has promised fixed payments in the future (its **liabilities**) and holds investments to pay for them (its **assets**). If interest rates move, both present values change. However, they can change by different amounts. **Immunisation** means arranging the assets so that a small rate move cannot leave your portfolio vunerable
+Immunisation is a way to arrange assets to protect yourself against rate changes. A concrete example of this is if a fund has fixed payments in the future (its **liabilities**) and has investments to pay for them (its **assets**). If interest rates move, both present values change. However, they can change by different amounts. **Immunisation** means arranging the assets so that a small rate move cannot leave your portfolio vunerable, so that your assets can always "cover" your liabilities.
 
 Three numbers describe how a stream of cash flows $C_i$ at times $t_i$ reacts to the rate. With continuous compounding at rate $r$ and present value $V = \sum_i C_i e^{-rt_i}$:
 
@@ -17,7 +17,7 @@ $$\tau = \frac{\sum_i t_i\, C_i e^{-rt_i}}{V}, \qquad \nu = -\frac{V'(r)}{V(r)},
 
 **Redington immunisation**:
 
-This is true, aka a portfolio is "Redington Immune" if the three following conditions are met:
+This is true, aka a portfolio is "Redington Immune", if all three conditions are met:
 $$V_A = V_L,\qquad \tau_A=\tau_L,\qquad c_A \ge c_L$$
 
 ## My example
