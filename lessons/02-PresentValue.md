@@ -32,7 +32,9 @@ Equal payments give geometric series, which is useful to their clean formulas:
 2. Present values: £5,555.56, £6,430.04, £6,350.66, £5,880.24, £4,764.08, £5,671.53. Together that's £34,652.10.
 3. NPV:
 
-$$\text{NPV}(8\%) = -25000 + \sum_{t=1}^{6}\frac{C_t}{1.08^{t}} = -25000 + 34652.10 = 9652.10$$
+```math
+\text{NPV}(8\%) = -25000 + \sum_{t=1}^{6}\frac{C_t}{1.08^{t}} = -25000 + 34652.10 = 9652.10
+```
 
    That's £9,652.10. It's positive, so the cart is worth buying.
 ## Solved exercises
