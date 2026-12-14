@@ -63,4 +63,4 @@ $$V = 1000e^{-0.08} + 500e^{-0.12} = \text{£}1{,}370, \quad \tau = \frac{2(923.
 
 # Spreadsheet
 
-[03-Immunisation.xlsx](../excel/03-Immunisation.xlsx) has two sheets: *Instructions* and *Immunise*. You put in up to four liabilities and it works out their PV, duration and convexity. Then it finds how much to put in each of two zero-coupon bonds so that the PV and duration match, checks convexity, and shows the surplus for rate moves from −3% to +3%. The starting numbers are from my example above!
+[03-Immunisation.xlsx](../spreadsheets/03-Immunisation.xlsx) has two sheets: *Instructions* and *Immunise*. You put in up to four liabilities and it works out their PV, duration and convexity. Then it finds how much to put in each of two zero-coupon bonds so that the PV and duration match, checks convexity, and shows the surplus for rate moves from −3% to +3%. The starting numbers are from my example above!
